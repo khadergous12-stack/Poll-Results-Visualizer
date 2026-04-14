@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+wordcloud
+plotly
+kaleido
+reportlab
